@@ -71,4 +71,3 @@ This canvas documents the complete implementation journey for the UXPS project. 
 
 ---
 
-*This canvas serves as the authoritative reference for architectural decisions made during the Portfolio v2 implementation.*
